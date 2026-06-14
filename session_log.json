@@ -1,0 +1,2389 @@
+[
+  {
+    "frame": 1,
+    "state": "DENSE",
+    "density": 0.12173611111111111,
+    "chaos": 0.0,
+    "n_persons": 37
+  },
+  {
+    "frame": 2,
+    "state": "DENSE",
+    "density": 0.1536501736111111,
+    "chaos": 3.756457805633545,
+    "n_persons": 37
+  },
+  {
+    "frame": 3,
+    "state": "DENSE",
+    "density": 0.13890190972222222,
+    "chaos": 2.0048913955688477,
+    "n_persons": 34
+  },
+  {
+    "frame": 4,
+    "state": "DENSE",
+    "density": 0.13928385416666667,
+    "chaos": 1.6841586828231812,
+    "n_persons": 34
+  },
+  {
+    "frame": 5,
+    "state": "DENSE",
+    "density": 0.15823784722222223,
+    "chaos": 1.6535800695419312,
+    "n_persons": 35
+  },
+  {
+    "frame": 6,
+    "state": "DENSE",
+    "density": 0.15726996527777778,
+    "chaos": 1.7395145893096924,
+    "n_persons": 36
+  },
+  {
+    "frame": 7,
+    "state": "DENSE",
+    "density": 0.1548394097222222,
+    "chaos": 2.3722569942474365,
+    "n_persons": 35
+  },
+  {
+    "frame": 8,
+    "state": "DENSE",
+    "density": 0.15313368055555557,
+    "chaos": 4.595126628875732,
+    "n_persons": 36
+  },
+  {
+    "frame": 9,
+    "state": "DENSE",
+    "density": 0.1591232638888889,
+    "chaos": 2.5511534214019775,
+    "n_persons": 36
+  },
+  {
+    "frame": 10,
+    "state": "DENSE",
+    "density": 0.14782118055555554,
+    "chaos": 2.490784168243408,
+    "n_persons": 34
+  },
+  {
+    "frame": 11,
+    "state": "DENSE",
+    "density": 0.14862847222222222,
+    "chaos": 2.293767213821411,
+    "n_persons": 33
+  },
+  {
+    "frame": 12,
+    "state": "DENSE",
+    "density": 0.141875,
+    "chaos": 2.364898681640625,
+    "n_persons": 38
+  },
+  {
+    "frame": 13,
+    "state": "DENSE",
+    "density": 0.13886284722222222,
+    "chaos": 4.028374195098877,
+    "n_persons": 36
+  },
+  {
+    "frame": 14,
+    "state": "DENSE",
+    "density": 0.1588107638888889,
+    "chaos": 2.593003749847412,
+    "n_persons": 36
+  },
+  {
+    "frame": 15,
+    "state": "DENSE",
+    "density": 0.15121961805555556,
+    "chaos": 2.298283338546753,
+    "n_persons": 32
+  },
+  {
+    "frame": 16,
+    "state": "DENSE",
+    "density": 0.14796006944444445,
+    "chaos": 2.120551586151123,
+    "n_persons": 31
+  },
+  {
+    "frame": 17,
+    "state": "DENSE",
+    "density": 0.16371961805555554,
+    "chaos": 2.007457733154297,
+    "n_persons": 35
+  },
+  {
+    "frame": 18,
+    "state": "DENSE",
+    "density": 0.17342447916666667,
+    "chaos": 4.180113792419434,
+    "n_persons": 36
+  },
+  {
+    "frame": 19,
+    "state": "DENSE",
+    "density": 0.1710546875,
+    "chaos": 2.5707740783691406,
+    "n_persons": 35
+  },
+  {
+    "frame": 20,
+    "state": "DENSE",
+    "density": 0.16987847222222222,
+    "chaos": 2.5718271732330322,
+    "n_persons": 35
+  },
+  {
+    "frame": 21,
+    "state": "DENSE",
+    "density": 0.16219618055555557,
+    "chaos": 2.396955728530884,
+    "n_persons": 33
+  },
+  {
+    "frame": 22,
+    "state": "DENSE",
+    "density": 0.15702690972222222,
+    "chaos": 2.3565499782562256,
+    "n_persons": 33
+  },
+  {
+    "frame": 23,
+    "state": "DENSE",
+    "density": 0.1515277777777778,
+    "chaos": 6.139919281005859,
+    "n_persons": 34
+  },
+  {
+    "frame": 24,
+    "state": "DENSE",
+    "density": 0.152421875,
+    "chaos": 2.506747245788574,
+    "n_persons": 33
+  },
+  {
+    "frame": 25,
+    "state": "DENSE",
+    "density": 0.15345486111111112,
+    "chaos": 2.6784000396728516,
+    "n_persons": 34
+  },
+  {
+    "frame": 26,
+    "state": "DENSE",
+    "density": 0.15754340277777779,
+    "chaos": 3.1766130924224854,
+    "n_persons": 34
+  },
+  {
+    "frame": 27,
+    "state": "DENSE",
+    "density": 0.15266927083333334,
+    "chaos": 2.6755430698394775,
+    "n_persons": 34
+  },
+  {
+    "frame": 28,
+    "state": "DENSE",
+    "density": 0.14872829861111111,
+    "chaos": 5.1262078285217285,
+    "n_persons": 33
+  },
+  {
+    "frame": 29,
+    "state": "DENSE",
+    "density": 0.15334201388888888,
+    "chaos": 3.458458185195923,
+    "n_persons": 33
+  },
+  {
+    "frame": 30,
+    "state": "DENSE",
+    "density": 0.1531597222222222,
+    "chaos": 3.356196165084839,
+    "n_persons": 34
+  },
+  {
+    "frame": 31,
+    "state": "DENSE",
+    "density": 0.15046006944444446,
+    "chaos": 3.5300145149230957,
+    "n_persons": 34
+  },
+  {
+    "frame": 32,
+    "state": "DENSE",
+    "density": 0.15049913194444445,
+    "chaos": 2.796323537826538,
+    "n_persons": 32
+  },
+  {
+    "frame": 33,
+    "state": "DENSE",
+    "density": 0.15375,
+    "chaos": 6.808778762817383,
+    "n_persons": 33
+  },
+  {
+    "frame": 34,
+    "state": "DENSE",
+    "density": 0.15011284722222223,
+    "chaos": 4.579479217529297,
+    "n_persons": 31
+  },
+  {
+    "frame": 35,
+    "state": "DENSE",
+    "density": 0.14353298611111112,
+    "chaos": 4.719953536987305,
+    "n_persons": 30
+  },
+  {
+    "frame": 36,
+    "state": "DENSE",
+    "density": 0.15751302083333332,
+    "chaos": 3.40696120262146,
+    "n_persons": 35
+  },
+  {
+    "frame": 37,
+    "state": "DENSE",
+    "density": 0.14026909722222222,
+    "chaos": 3.0656557083129883,
+    "n_persons": 34
+  },
+  {
+    "frame": 38,
+    "state": "DENSE",
+    "density": 0.13498697916666666,
+    "chaos": 4.104610443115234,
+    "n_persons": 36
+  },
+  {
+    "frame": 39,
+    "state": "DENSE",
+    "density": 0.15496527777777777,
+    "chaos": 4.240345001220703,
+    "n_persons": 34
+  },
+  {
+    "frame": 40,
+    "state": "DENSE",
+    "density": 0.15506510416666666,
+    "chaos": 4.744699954986572,
+    "n_persons": 34
+  },
+  {
+    "frame": 41,
+    "state": "DENSE",
+    "density": 0.15730034722222222,
+    "chaos": 3.1040894985198975,
+    "n_persons": 36
+  },
+  {
+    "frame": 42,
+    "state": "DENSE",
+    "density": 0.15319878472222223,
+    "chaos": 4.301199913024902,
+    "n_persons": 33
+  },
+  {
+    "frame": 43,
+    "state": "DENSE",
+    "density": 0.1560373263888889,
+    "chaos": 5.865196704864502,
+    "n_persons": 34
+  },
+  {
+    "frame": 44,
+    "state": "DENSE",
+    "density": 0.15839409722222222,
+    "chaos": 4.631101608276367,
+    "n_persons": 34
+  },
+  {
+    "frame": 45,
+    "state": "DENSE",
+    "density": 0.1692144097222222,
+    "chaos": 4.741947174072266,
+    "n_persons": 37
+  },
+  {
+    "frame": 46,
+    "state": "DENSE",
+    "density": 0.16510416666666666,
+    "chaos": 4.05015230178833,
+    "n_persons": 36
+  },
+  {
+    "frame": 47,
+    "state": "DENSE",
+    "density": 0.1636762152777778,
+    "chaos": 3.644885301589966,
+    "n_persons": 36
+  },
+  {
+    "frame": 48,
+    "state": "DENSE",
+    "density": 0.1578689236111111,
+    "chaos": 5.90604829788208,
+    "n_persons": 37
+  },
+  {
+    "frame": 49,
+    "state": "DENSE",
+    "density": 0.15418836805555555,
+    "chaos": 3.6000680923461914,
+    "n_persons": 38
+  },
+  {
+    "frame": 50,
+    "state": "DENSE",
+    "density": 0.16309461805555556,
+    "chaos": 2.973559856414795,
+    "n_persons": 40
+  },
+  {
+    "frame": 51,
+    "state": "DENSE",
+    "density": 0.16329427083333334,
+    "chaos": 3.530830144882202,
+    "n_persons": 39
+  },
+  {
+    "frame": 52,
+    "state": "DENSE",
+    "density": 0.16819878472222222,
+    "chaos": 3.896437406539917,
+    "n_persons": 39
+  },
+  {
+    "frame": 53,
+    "state": "DENSE",
+    "density": 0.14514322916666667,
+    "chaos": 6.95175838470459,
+    "n_persons": 34
+  },
+  {
+    "frame": 54,
+    "state": "DENSE",
+    "density": 0.1524045138888889,
+    "chaos": 4.33742094039917,
+    "n_persons": 36
+  },
+  {
+    "frame": 55,
+    "state": "DENSE",
+    "density": 0.17151475694444446,
+    "chaos": 4.382935047149658,
+    "n_persons": 37
+  },
+  {
+    "frame": 56,
+    "state": "DENSE",
+    "density": 0.17536024305555556,
+    "chaos": 3.6800878047943115,
+    "n_persons": 38
+  },
+  {
+    "frame": 57,
+    "state": "DENSE",
+    "density": 0.17996527777777777,
+    "chaos": 3.347986936569214,
+    "n_persons": 38
+  },
+  {
+    "frame": 58,
+    "state": "DENSE",
+    "density": 0.1651519097222222,
+    "chaos": 6.087714195251465,
+    "n_persons": 36
+  },
+  {
+    "frame": 59,
+    "state": "DENSE",
+    "density": 0.17128038194444445,
+    "chaos": 4.635462284088135,
+    "n_persons": 38
+  },
+  {
+    "frame": 60,
+    "state": "DENSE",
+    "density": 0.16971354166666666,
+    "chaos": 4.4082818031311035,
+    "n_persons": 39
+  },
+  {
+    "frame": 61,
+    "state": "DENSE",
+    "density": 0.16740451388888888,
+    "chaos": 3.9252727031707764,
+    "n_persons": 37
+  },
+  {
+    "frame": 62,
+    "state": "DENSE",
+    "density": 0.17061197916666668,
+    "chaos": 4.085803508758545,
+    "n_persons": 38
+  },
+  {
+    "frame": 63,
+    "state": "DENSE",
+    "density": 0.16195746527777777,
+    "chaos": 5.618424892425537,
+    "n_persons": 37
+  },
+  {
+    "frame": 64,
+    "state": "DENSE",
+    "density": 0.15851996527777779,
+    "chaos": 3.475630521774292,
+    "n_persons": 39
+  },
+  {
+    "frame": 65,
+    "state": "DENSE",
+    "density": 0.16497395833333334,
+    "chaos": 3.425600290298462,
+    "n_persons": 36
+  },
+  {
+    "frame": 66,
+    "state": "DENSE",
+    "density": 0.16962239583333333,
+    "chaos": 3.9623055458068848,
+    "n_persons": 38
+  },
+  {
+    "frame": 67,
+    "state": "DENSE",
+    "density": 0.16435763888888888,
+    "chaos": 3.850712537765503,
+    "n_persons": 36
+  },
+  {
+    "frame": 68,
+    "state": "DENSE",
+    "density": 0.1569574652777778,
+    "chaos": 5.962538242340088,
+    "n_persons": 34
+  },
+  {
+    "frame": 69,
+    "state": "DENSE",
+    "density": 0.16494791666666667,
+    "chaos": 3.441526412963867,
+    "n_persons": 35
+  },
+  {
+    "frame": 70,
+    "state": "DENSE",
+    "density": 0.17163194444444443,
+    "chaos": 3.930447578430176,
+    "n_persons": 37
+  },
+  {
+    "frame": 71,
+    "state": "DENSE",
+    "density": 0.1661111111111111,
+    "chaos": 4.607072353363037,
+    "n_persons": 38
+  },
+  {
+    "frame": 72,
+    "state": "DENSE",
+    "density": 0.16266927083333332,
+    "chaos": 4.412737846374512,
+    "n_persons": 37
+  },
+  {
+    "frame": 73,
+    "state": "DENSE",
+    "density": 0.1515798611111111,
+    "chaos": 6.086331367492676,
+    "n_persons": 39
+  },
+  {
+    "frame": 74,
+    "state": "DENSE",
+    "density": 0.17960503472222222,
+    "chaos": 5.6612114906311035,
+    "n_persons": 40
+  },
+  {
+    "frame": 75,
+    "state": "DENSE",
+    "density": 0.17937065972222221,
+    "chaos": 4.802211284637451,
+    "n_persons": 43
+  },
+  {
+    "frame": 76,
+    "state": "DENSE",
+    "density": 0.1595138888888889,
+    "chaos": 4.674219608306885,
+    "n_persons": 41
+  },
+  {
+    "frame": 77,
+    "state": "DENSE",
+    "density": 0.15985677083333333,
+    "chaos": 4.158313751220703,
+    "n_persons": 41
+  },
+  {
+    "frame": 78,
+    "state": "DENSE",
+    "density": 0.1874435763888889,
+    "chaos": 5.558193683624268,
+    "n_persons": 40
+  },
+  {
+    "frame": 79,
+    "state": "DENSE",
+    "density": 0.18085069444444443,
+    "chaos": 4.9599738121032715,
+    "n_persons": 38
+  },
+  {
+    "frame": 80,
+    "state": "DENSE",
+    "density": 0.1803298611111111,
+    "chaos": 4.26836633682251,
+    "n_persons": 39
+  },
+  {
+    "frame": 81,
+    "state": "DENSE",
+    "density": 0.17302083333333335,
+    "chaos": 3.831577777862549,
+    "n_persons": 37
+  },
+  {
+    "frame": 82,
+    "state": "DENSE",
+    "density": 0.18005208333333333,
+    "chaos": 3.520745277404785,
+    "n_persons": 38
+  },
+  {
+    "frame": 83,
+    "state": "DENSE",
+    "density": 0.18407552083333334,
+    "chaos": 6.235462665557861,
+    "n_persons": 38
+  },
+  {
+    "frame": 84,
+    "state": "DENSE",
+    "density": 0.18690104166666666,
+    "chaos": 4.096936225891113,
+    "n_persons": 39
+  },
+  {
+    "frame": 85,
+    "state": "DENSE",
+    "density": 0.17884982638888888,
+    "chaos": 4.107609748840332,
+    "n_persons": 37
+  },
+  {
+    "frame": 86,
+    "state": "DENSE",
+    "density": 0.1839800347222222,
+    "chaos": 4.12076997756958,
+    "n_persons": 37
+  },
+  {
+    "frame": 87,
+    "state": "DENSE",
+    "density": 0.18580729166666668,
+    "chaos": 3.833273410797119,
+    "n_persons": 38
+  },
+  {
+    "frame": 88,
+    "state": "DENSE",
+    "density": 0.18350260416666667,
+    "chaos": 4.817920207977295,
+    "n_persons": 37
+  },
+  {
+    "frame": 89,
+    "state": "DENSE",
+    "density": 0.18442708333333332,
+    "chaos": 3.68151593208313,
+    "n_persons": 38
+  },
+  {
+    "frame": 90,
+    "state": "DENSE",
+    "density": 0.18114149305555555,
+    "chaos": 3.4214437007904053,
+    "n_persons": 35
+  },
+  {
+    "frame": 91,
+    "state": "DENSE",
+    "density": 0.17206163194444443,
+    "chaos": 3.637950897216797,
+    "n_persons": 38
+  },
+  {
+    "frame": 92,
+    "state": "DENSE",
+    "density": 0.18358940972222224,
+    "chaos": 3.6998579502105713,
+    "n_persons": 39
+  },
+  {
+    "frame": 93,
+    "state": "DENSE",
+    "density": 0.16978732638888888,
+    "chaos": 4.577763557434082,
+    "n_persons": 38
+  },
+  {
+    "frame": 94,
+    "state": "DENSE",
+    "density": 0.17631510416666665,
+    "chaos": 2.7655158042907715,
+    "n_persons": 35
+  },
+  {
+    "frame": 95,
+    "state": "DENSE",
+    "density": 0.18221788194444444,
+    "chaos": 2.569373846054077,
+    "n_persons": 36
+  },
+  {
+    "frame": 96,
+    "state": "DENSE",
+    "density": 0.17848958333333334,
+    "chaos": 2.8356735706329346,
+    "n_persons": 35
+  },
+  {
+    "frame": 97,
+    "state": "DENSE",
+    "density": 0.17319444444444446,
+    "chaos": 3.3133857250213623,
+    "n_persons": 35
+  },
+  {
+    "frame": 98,
+    "state": "DENSE",
+    "density": 0.18734375,
+    "chaos": 5.682295799255371,
+    "n_persons": 36
+  },
+  {
+    "frame": 99,
+    "state": "DENSE",
+    "density": 0.18579861111111112,
+    "chaos": 4.724833965301514,
+    "n_persons": 37
+  },
+  {
+    "frame": 100,
+    "state": "DENSE",
+    "density": 0.18301649305555556,
+    "chaos": 5.130202770233154,
+    "n_persons": 37
+  },
+  {
+    "frame": 101,
+    "state": "DENSE",
+    "density": 0.17704861111111111,
+    "chaos": 5.270686149597168,
+    "n_persons": 36
+  },
+  {
+    "frame": 102,
+    "state": "DENSE",
+    "density": 0.17433159722222222,
+    "chaos": 5.109410285949707,
+    "n_persons": 37
+  },
+  {
+    "frame": 103,
+    "state": "DENSE",
+    "density": 0.17577256944444444,
+    "chaos": 6.141668796539307,
+    "n_persons": 37
+  },
+  {
+    "frame": 104,
+    "state": "DENSE",
+    "density": 0.17540364583333334,
+    "chaos": 3.50730299949646,
+    "n_persons": 37
+  },
+  {
+    "frame": 105,
+    "state": "DENSE",
+    "density": 0.1619487847222222,
+    "chaos": 4.639843940734863,
+    "n_persons": 33
+  },
+  {
+    "frame": 106,
+    "state": "DENSE",
+    "density": 0.16364149305555556,
+    "chaos": 4.337881088256836,
+    "n_persons": 32
+  },
+  {
+    "frame": 107,
+    "state": "DENSE",
+    "density": 0.16270833333333334,
+    "chaos": 3.7550697326660156,
+    "n_persons": 31
+  },
+  {
+    "frame": 108,
+    "state": "DENSE",
+    "density": 0.16597222222222222,
+    "chaos": 4.930000305175781,
+    "n_persons": 33
+  },
+  {
+    "frame": 109,
+    "state": "DENSE",
+    "density": 0.15532552083333334,
+    "chaos": 2.7332205772399902,
+    "n_persons": 30
+  },
+  {
+    "frame": 110,
+    "state": "DENSE",
+    "density": 0.16434027777777777,
+    "chaos": 4.395138740539551,
+    "n_persons": 32
+  },
+  {
+    "frame": 111,
+    "state": "DENSE",
+    "density": 0.16045138888888888,
+    "chaos": 4.482842922210693,
+    "n_persons": 32
+  },
+  {
+    "frame": 112,
+    "state": "DENSE",
+    "density": 0.15979600694444446,
+    "chaos": 4.611598491668701,
+    "n_persons": 33
+  },
+  {
+    "frame": 113,
+    "state": "DENSE",
+    "density": 0.15726128472222223,
+    "chaos": 5.850982189178467,
+    "n_persons": 32
+  },
+  {
+    "frame": 114,
+    "state": "DENSE",
+    "density": 0.15819444444444444,
+    "chaos": 4.150530815124512,
+    "n_persons": 32
+  },
+  {
+    "frame": 115,
+    "state": "DENSE",
+    "density": 0.16332465277777777,
+    "chaos": 4.3304009437561035,
+    "n_persons": 34
+  },
+  {
+    "frame": 116,
+    "state": "DENSE",
+    "density": 0.15864149305555555,
+    "chaos": 3.9134695529937744,
+    "n_persons": 32
+  },
+  {
+    "frame": 117,
+    "state": "DENSE",
+    "density": 0.149375,
+    "chaos": 3.165682315826416,
+    "n_persons": 31
+  },
+  {
+    "frame": 118,
+    "state": "DENSE",
+    "density": 0.13643663194444444,
+    "chaos": 5.235051155090332,
+    "n_persons": 27
+  },
+  {
+    "frame": 119,
+    "state": "DENSE",
+    "density": 0.13854600694444444,
+    "chaos": 2.960988998413086,
+    "n_persons": 27
+  },
+  {
+    "frame": 120,
+    "state": "DENSE",
+    "density": 0.1480642361111111,
+    "chaos": 3.0770792961120605,
+    "n_persons": 29
+  },
+  {
+    "frame": 121,
+    "state": "DENSE",
+    "density": 0.1577690972222222,
+    "chaos": 2.7787299156188965,
+    "n_persons": 31
+  },
+  {
+    "frame": 122,
+    "state": "DENSE",
+    "density": 0.1500173611111111,
+    "chaos": 2.152841091156006,
+    "n_persons": 33
+  },
+  {
+    "frame": 123,
+    "state": "DENSE",
+    "density": 0.1568923611111111,
+    "chaos": 6.02730655670166,
+    "n_persons": 32
+  },
+  {
+    "frame": 124,
+    "state": "DENSE",
+    "density": 0.16697916666666668,
+    "chaos": 3.8610851764678955,
+    "n_persons": 34
+  },
+  {
+    "frame": 125,
+    "state": "DENSE",
+    "density": 0.16694878472222222,
+    "chaos": 4.460817337036133,
+    "n_persons": 34
+  },
+  {
+    "frame": 126,
+    "state": "DENSE",
+    "density": 0.170703125,
+    "chaos": 3.662423610687256,
+    "n_persons": 35
+  },
+  {
+    "frame": 127,
+    "state": "DENSE",
+    "density": 0.15131510416666666,
+    "chaos": 3.2978954315185547,
+    "n_persons": 36
+  },
+  {
+    "frame": 128,
+    "state": "DENSE",
+    "density": 0.16020399305555555,
+    "chaos": 4.966598033905029,
+    "n_persons": 32
+  },
+  {
+    "frame": 129,
+    "state": "DENSE",
+    "density": 0.1569140625,
+    "chaos": 4.425377368927002,
+    "n_persons": 31
+  },
+  {
+    "frame": 130,
+    "state": "DENSE",
+    "density": 0.1558767361111111,
+    "chaos": 3.7004480361938477,
+    "n_persons": 31
+  },
+  {
+    "frame": 131,
+    "state": "DENSE",
+    "density": 0.14134114583333332,
+    "chaos": 4.169718265533447,
+    "n_persons": 32
+  },
+  {
+    "frame": 132,
+    "state": "DENSE",
+    "density": 0.14410590277777777,
+    "chaos": 3.588566780090332,
+    "n_persons": 33
+  },
+  {
+    "frame": 133,
+    "state": "DENSE",
+    "density": 0.15903211805555556,
+    "chaos": 4.938329219818115,
+    "n_persons": 31
+  },
+  {
+    "frame": 134,
+    "state": "DENSE",
+    "density": 0.15850694444444444,
+    "chaos": 3.700770378112793,
+    "n_persons": 30
+  },
+  {
+    "frame": 135,
+    "state": "DENSE",
+    "density": 0.15779079861111112,
+    "chaos": 3.641402006149292,
+    "n_persons": 31
+  },
+  {
+    "frame": 136,
+    "state": "DENSE",
+    "density": 0.1454513888888889,
+    "chaos": 3.753140926361084,
+    "n_persons": 28
+  },
+  {
+    "frame": 137,
+    "state": "DENSE",
+    "density": 0.1452951388888889,
+    "chaos": 3.9564359188079834,
+    "n_persons": 29
+  },
+  {
+    "frame": 138,
+    "state": "DENSE",
+    "density": 0.14456163194444444,
+    "chaos": 4.984208583831787,
+    "n_persons": 30
+  },
+  {
+    "frame": 139,
+    "state": "DENSE",
+    "density": 0.14201822916666668,
+    "chaos": 3.386902093887329,
+    "n_persons": 29
+  },
+  {
+    "frame": 140,
+    "state": "DENSE",
+    "density": 0.14080729166666667,
+    "chaos": 3.186931610107422,
+    "n_persons": 28
+  },
+  {
+    "frame": 141,
+    "state": "DENSE",
+    "density": 0.1434548611111111,
+    "chaos": 3.3279714584350586,
+    "n_persons": 29
+  },
+  {
+    "frame": 142,
+    "state": "DENSE",
+    "density": 0.14131944444444444,
+    "chaos": 3.014688014984131,
+    "n_persons": 28
+  },
+  {
+    "frame": 143,
+    "state": "DENSE",
+    "density": 0.141875,
+    "chaos": 5.820960521697998,
+    "n_persons": 29
+  },
+  {
+    "frame": 144,
+    "state": "DENSE",
+    "density": 0.14300347222222223,
+    "chaos": 3.6205403804779053,
+    "n_persons": 30
+  },
+  {
+    "frame": 145,
+    "state": "DENSE",
+    "density": 0.14161458333333332,
+    "chaos": 2.7011611461639404,
+    "n_persons": 30
+  },
+  {
+    "frame": 146,
+    "state": "DENSE",
+    "density": 0.1354861111111111,
+    "chaos": 2.220987319946289,
+    "n_persons": 28
+  },
+  {
+    "frame": 147,
+    "state": "DENSE",
+    "density": 0.13491319444444444,
+    "chaos": 2.5619044303894043,
+    "n_persons": 28
+  },
+  {
+    "frame": 148,
+    "state": "DENSE",
+    "density": 0.14384114583333332,
+    "chaos": 4.33411169052124,
+    "n_persons": 29
+  },
+  {
+    "frame": 149,
+    "state": "DENSE",
+    "density": 0.1379123263888889,
+    "chaos": 2.9255499839782715,
+    "n_persons": 29
+  },
+  {
+    "frame": 150,
+    "state": "DENSE",
+    "density": 0.1354296875,
+    "chaos": 3.104403257369995,
+    "n_persons": 28
+  },
+  {
+    "frame": 151,
+    "state": "DENSE",
+    "density": 0.1440407986111111,
+    "chaos": 3.84491229057312,
+    "n_persons": 31
+  },
+  {
+    "frame": 152,
+    "state": "DENSE",
+    "density": 0.14162760416666667,
+    "chaos": 3.701711416244507,
+    "n_persons": 31
+  },
+  {
+    "frame": 153,
+    "state": "DENSE",
+    "density": 0.14044270833333333,
+    "chaos": 4.528172016143799,
+    "n_persons": 30
+  },
+  {
+    "frame": 154,
+    "state": "DENSE",
+    "density": 0.13188802083333334,
+    "chaos": 2.7821340560913086,
+    "n_persons": 29
+  },
+  {
+    "frame": 155,
+    "state": "DENSE",
+    "density": 0.1352560763888889,
+    "chaos": 1.9833053350448608,
+    "n_persons": 30
+  },
+  {
+    "frame": 156,
+    "state": "DENSE",
+    "density": 0.1333420138888889,
+    "chaos": 1.9055655002593994,
+    "n_persons": 29
+  },
+  {
+    "frame": 157,
+    "state": "DENSE",
+    "density": 0.13147135416666667,
+    "chaos": 2.5644586086273193,
+    "n_persons": 30
+  },
+  {
+    "frame": 158,
+    "state": "DENSE",
+    "density": 0.133984375,
+    "chaos": 5.0841474533081055,
+    "n_persons": 30
+  },
+  {
+    "frame": 159,
+    "state": "DENSE",
+    "density": 0.13419270833333333,
+    "chaos": 2.0551886558532715,
+    "n_persons": 30
+  },
+  {
+    "frame": 160,
+    "state": "DENSE",
+    "density": 0.1355685763888889,
+    "chaos": 3.3310253620147705,
+    "n_persons": 28
+  },
+  {
+    "frame": 161,
+    "state": "DENSE",
+    "density": 0.13600260416666668,
+    "chaos": 3.149113893508911,
+    "n_persons": 29
+  },
+  {
+    "frame": 162,
+    "state": "DENSE",
+    "density": 0.13207465277777777,
+    "chaos": 2.882453203201294,
+    "n_persons": 28
+  },
+  {
+    "frame": 163,
+    "state": "DENSE",
+    "density": 0.14090711805555556,
+    "chaos": 3.6928470134735107,
+    "n_persons": 30
+  },
+  {
+    "frame": 164,
+    "state": "DENSE",
+    "density": 0.14036024305555556,
+    "chaos": 1.5992847681045532,
+    "n_persons": 29
+  },
+  {
+    "frame": 165,
+    "state": "DENSE",
+    "density": 0.1423828125,
+    "chaos": 2.099843978881836,
+    "n_persons": 29
+  },
+  {
+    "frame": 166,
+    "state": "DENSE",
+    "density": 0.14175347222222223,
+    "chaos": 1.8095425367355347,
+    "n_persons": 29
+  },
+  {
+    "frame": 167,
+    "state": "DENSE",
+    "density": 0.14100694444444445,
+    "chaos": 1.6050176620483398,
+    "n_persons": 29
+  },
+  {
+    "frame": 168,
+    "state": "DENSE",
+    "density": 0.14607638888888888,
+    "chaos": 3.098010540008545,
+    "n_persons": 30
+  },
+  {
+    "frame": 169,
+    "state": "DENSE",
+    "density": 0.1409548611111111,
+    "chaos": 1.6017913818359375,
+    "n_persons": 29
+  },
+  {
+    "frame": 170,
+    "state": "DENSE",
+    "density": 0.13945746527777778,
+    "chaos": 3.2060415744781494,
+    "n_persons": 29
+  },
+  {
+    "frame": 171,
+    "state": "DENSE",
+    "density": 0.13794270833333333,
+    "chaos": 2.893510341644287,
+    "n_persons": 29
+  },
+  {
+    "frame": 172,
+    "state": "DENSE",
+    "density": 0.13979600694444444,
+    "chaos": 3.757826328277588,
+    "n_persons": 29
+  },
+  {
+    "frame": 173,
+    "state": "DENSE",
+    "density": 0.1312456597222222,
+    "chaos": 4.635406970977783,
+    "n_persons": 27
+  },
+  {
+    "frame": 174,
+    "state": "DENSE",
+    "density": 0.13330729166666666,
+    "chaos": 2.466270923614502,
+    "n_persons": 27
+  },
+  {
+    "frame": 175,
+    "state": "DENSE",
+    "density": 0.1340234375,
+    "chaos": 2.5547008514404297,
+    "n_persons": 27
+  },
+  {
+    "frame": 176,
+    "state": "DENSE",
+    "density": 0.133203125,
+    "chaos": 2.1869566440582275,
+    "n_persons": 28
+  },
+  {
+    "frame": 177,
+    "state": "DENSE",
+    "density": 0.1337282986111111,
+    "chaos": 2.362837791442871,
+    "n_persons": 28
+  },
+  {
+    "frame": 178,
+    "state": "DENSE",
+    "density": 0.13615451388888888,
+    "chaos": 3.3364806175231934,
+    "n_persons": 29
+  },
+  {
+    "frame": 179,
+    "state": "DENSE",
+    "density": 0.13549913194444443,
+    "chaos": 1.8236266374588013,
+    "n_persons": 28
+  },
+  {
+    "frame": 180,
+    "state": "DENSE",
+    "density": 0.13756944444444444,
+    "chaos": 1.4445103406906128,
+    "n_persons": 28
+  },
+  {
+    "frame": 181,
+    "state": "DENSE",
+    "density": 0.1377907986111111,
+    "chaos": 1.8921293020248413,
+    "n_persons": 29
+  },
+  {
+    "frame": 182,
+    "state": "DENSE",
+    "density": 0.1341623263888889,
+    "chaos": 1.868250846862793,
+    "n_persons": 29
+  },
+  {
+    "frame": 183,
+    "state": "DENSE",
+    "density": 0.13446614583333333,
+    "chaos": 3.496875047683716,
+    "n_persons": 28
+  },
+  {
+    "frame": 184,
+    "state": "DENSE",
+    "density": 0.13178385416666666,
+    "chaos": 2.084750175476074,
+    "n_persons": 27
+  },
+  {
+    "frame": 185,
+    "state": "DENSE",
+    "density": 0.13776475694444446,
+    "chaos": 2.2318074703216553,
+    "n_persons": 27
+  },
+  {
+    "frame": 186,
+    "state": "DENSE",
+    "density": 0.13656684027777777,
+    "chaos": 2.3706467151641846,
+    "n_persons": 27
+  },
+  {
+    "frame": 187,
+    "state": "DENSE",
+    "density": 0.1409982638888889,
+    "chaos": 2.0313615798950195,
+    "n_persons": 28
+  },
+  {
+    "frame": 188,
+    "state": "DENSE",
+    "density": 0.14047743055555556,
+    "chaos": 3.2122998237609863,
+    "n_persons": 29
+  },
+  {
+    "frame": 189,
+    "state": "DENSE",
+    "density": 0.13883680555555555,
+    "chaos": 2.19411301612854,
+    "n_persons": 27
+  },
+  {
+    "frame": 190,
+    "state": "DENSE",
+    "density": 0.1410112847222222,
+    "chaos": 1.9760669469833374,
+    "n_persons": 28
+  },
+  {
+    "frame": 191,
+    "state": "DENSE",
+    "density": 0.14573350694444445,
+    "chaos": 2.256267786026001,
+    "n_persons": 29
+  },
+  {
+    "frame": 192,
+    "state": "DENSE",
+    "density": 0.14727864583333333,
+    "chaos": 2.3285059928894043,
+    "n_persons": 29
+  },
+  {
+    "frame": 193,
+    "state": "DENSE",
+    "density": 0.14674479166666668,
+    "chaos": 3.5554039478302,
+    "n_persons": 29
+  },
+  {
+    "frame": 194,
+    "state": "DENSE",
+    "density": 0.14821180555555555,
+    "chaos": 2.4973976612091064,
+    "n_persons": 29
+  },
+  {
+    "frame": 195,
+    "state": "DENSE",
+    "density": 0.1492534722222222,
+    "chaos": 2.833364486694336,
+    "n_persons": 30
+  },
+  {
+    "frame": 196,
+    "state": "DENSE",
+    "density": 0.14513020833333334,
+    "chaos": 2.6219635009765625,
+    "n_persons": 29
+  },
+  {
+    "frame": 197,
+    "state": "DENSE",
+    "density": 0.1500173611111111,
+    "chaos": 2.5689828395843506,
+    "n_persons": 30
+  },
+  {
+    "frame": 198,
+    "state": "DENSE",
+    "density": 0.1526779513888889,
+    "chaos": 4.025196075439453,
+    "n_persons": 31
+  },
+  {
+    "frame": 199,
+    "state": "DENSE",
+    "density": 0.15171440972222222,
+    "chaos": 2.4931530952453613,
+    "n_persons": 30
+  },
+  {
+    "frame": 200,
+    "state": "DENSE",
+    "density": 0.15395399305555554,
+    "chaos": 2.962149143218994,
+    "n_persons": 31
+  },
+  {
+    "frame": 201,
+    "state": "DENSE",
+    "density": 0.15243489583333333,
+    "chaos": 2.8953053951263428,
+    "n_persons": 31
+  },
+  {
+    "frame": 202,
+    "state": "DENSE",
+    "density": 0.15212239583333334,
+    "chaos": 3.3198494911193848,
+    "n_persons": 31
+  },
+  {
+    "frame": 203,
+    "state": "DENSE",
+    "density": 0.14536024305555556,
+    "chaos": 4.039384841918945,
+    "n_persons": 31
+  },
+  {
+    "frame": 204,
+    "state": "DENSE",
+    "density": 0.14598524305555555,
+    "chaos": 2.9477250576019287,
+    "n_persons": 31
+  },
+  {
+    "frame": 205,
+    "state": "DENSE",
+    "density": 0.14432291666666666,
+    "chaos": 2.6893129348754883,
+    "n_persons": 30
+  },
+  {
+    "frame": 206,
+    "state": "DENSE",
+    "density": 0.1453515625,
+    "chaos": 2.752243757247925,
+    "n_persons": 32
+  },
+  {
+    "frame": 207,
+    "state": "DENSE",
+    "density": 0.14424913194444444,
+    "chaos": 2.9627492427825928,
+    "n_persons": 30
+  },
+  {
+    "frame": 208,
+    "state": "DENSE",
+    "density": 0.12727430555555555,
+    "chaos": 3.938082218170166,
+    "n_persons": 27
+  },
+  {
+    "frame": 209,
+    "state": "DENSE",
+    "density": 0.12571614583333332,
+    "chaos": 2.315894365310669,
+    "n_persons": 27
+  },
+  {
+    "frame": 210,
+    "state": "DENSE",
+    "density": 0.12174913194444445,
+    "chaos": 2.559454917907715,
+    "n_persons": 27
+  },
+  {
+    "frame": 211,
+    "state": "DENSE",
+    "density": 0.11987847222222223,
+    "chaos": 2.4408211708068848,
+    "n_persons": 26
+  },
+  {
+    "frame": 212,
+    "state": "DENSE",
+    "density": 0.11365017361111111,
+    "chaos": 2.298874855041504,
+    "n_persons": 25
+  },
+  {
+    "frame": 213,
+    "state": "SAFE",
+    "density": 0.11375434027777778,
+    "chaos": 3.4553279876708984,
+    "n_persons": 26
+  },
+  {
+    "frame": 214,
+    "state": "SAFE",
+    "density": 0.10904513888888889,
+    "chaos": 2.4939262866973877,
+    "n_persons": 25
+  },
+  {
+    "frame": 215,
+    "state": "SAFE",
+    "density": 0.11657552083333333,
+    "chaos": 2.9418911933898926,
+    "n_persons": 26
+  },
+  {
+    "frame": 216,
+    "state": "SAFE",
+    "density": 0.12141059027777777,
+    "chaos": 3.0656120777130127,
+    "n_persons": 28
+  },
+  {
+    "frame": 217,
+    "state": "SAFE",
+    "density": 0.12925347222222222,
+    "chaos": 3.93033766746521,
+    "n_persons": 28
+  },
+  {
+    "frame": 218,
+    "state": "DENSE",
+    "density": 0.12302517361111111,
+    "chaos": 4.725208282470703,
+    "n_persons": 32
+  },
+  {
+    "frame": 219,
+    "state": "DENSE",
+    "density": 0.14404947916666666,
+    "chaos": 2.87308406829834,
+    "n_persons": 30
+  },
+  {
+    "frame": 220,
+    "state": "DENSE",
+    "density": 0.12708767361111112,
+    "chaos": 2.5034749507904053,
+    "n_persons": 30
+  },
+  {
+    "frame": 221,
+    "state": "DENSE",
+    "density": 0.12568142361111112,
+    "chaos": 2.3058931827545166,
+    "n_persons": 30
+  },
+  {
+    "frame": 222,
+    "state": "DENSE",
+    "density": 0.1393923611111111,
+    "chaos": 1.8843729496002197,
+    "n_persons": 29
+  },
+  {
+    "frame": 223,
+    "state": "DENSE",
+    "density": 0.13476128472222224,
+    "chaos": 3.39849853515625,
+    "n_persons": 29
+  },
+  {
+    "frame": 224,
+    "state": "DENSE",
+    "density": 0.12817708333333333,
+    "chaos": 2.0711541175842285,
+    "n_persons": 27
+  },
+  {
+    "frame": 225,
+    "state": "DENSE",
+    "density": 0.1206857638888889,
+    "chaos": 1.4049957990646362,
+    "n_persons": 24
+  },
+  {
+    "frame": 226,
+    "state": "DENSE",
+    "density": 0.11611111111111111,
+    "chaos": 1.2255405187606812,
+    "n_persons": 25
+  },
+  {
+    "frame": 227,
+    "state": "DENSE",
+    "density": 0.1131467013888889,
+    "chaos": 1.2771124839782715,
+    "n_persons": 24
+  },
+  {
+    "frame": 228,
+    "state": "SAFE",
+    "density": 0.10715277777777778,
+    "chaos": 3.8672711849212646,
+    "n_persons": 26
+  },
+  {
+    "frame": 229,
+    "state": "SAFE",
+    "density": 0.12274305555555555,
+    "chaos": 3.7450454235076904,
+    "n_persons": 26
+  },
+  {
+    "frame": 230,
+    "state": "SAFE",
+    "density": 0.12375,
+    "chaos": 3.269394874572754,
+    "n_persons": 27
+  },
+  {
+    "frame": 231,
+    "state": "DENSE",
+    "density": 0.12815538194444445,
+    "chaos": 3.0490498542785645,
+    "n_persons": 28
+  },
+  {
+    "frame": 232,
+    "state": "DENSE",
+    "density": 0.12519965277777778,
+    "chaos": 2.6473500728607178,
+    "n_persons": 28
+  },
+  {
+    "frame": 233,
+    "state": "DENSE",
+    "density": 0.12838541666666667,
+    "chaos": 2.2429544925689697,
+    "n_persons": 28
+  },
+  {
+    "frame": 234,
+    "state": "DENSE",
+    "density": 0.12133680555555555,
+    "chaos": 3.972644567489624,
+    "n_persons": 26
+  },
+  {
+    "frame": 235,
+    "state": "DENSE",
+    "density": 0.11651475694444445,
+    "chaos": 2.108826160430908,
+    "n_persons": 25
+  },
+  {
+    "frame": 236,
+    "state": "DENSE",
+    "density": 0.11394965277777777,
+    "chaos": 2.2742512226104736,
+    "n_persons": 23
+  },
+  {
+    "frame": 237,
+    "state": "SAFE",
+    "density": 0.11235243055555555,
+    "chaos": 2.0282392501831055,
+    "n_persons": 24
+  },
+  {
+    "frame": 238,
+    "state": "SAFE",
+    "density": 0.1128515625,
+    "chaos": 2.044034719467163,
+    "n_persons": 25
+  },
+  {
+    "frame": 239,
+    "state": "SAFE",
+    "density": 0.11148871527777778,
+    "chaos": 3.5571482181549072,
+    "n_persons": 24
+  },
+  {
+    "frame": 240,
+    "state": "SAFE",
+    "density": 0.11262152777777777,
+    "chaos": 2.3211517333984375,
+    "n_persons": 25
+  },
+  {
+    "frame": 241,
+    "state": "SAFE",
+    "density": 0.12331163194444444,
+    "chaos": 3.601426124572754,
+    "n_persons": 26
+  },
+  {
+    "frame": 242,
+    "state": "SAFE",
+    "density": 0.11930989583333333,
+    "chaos": 3.4112818241119385,
+    "n_persons": 25
+  },
+  {
+    "frame": 243,
+    "state": "SAFE",
+    "density": 0.10916666666666666,
+    "chaos": 3.0023460388183594,
+    "n_persons": 22
+  },
+  {
+    "frame": 244,
+    "state": "SAFE",
+    "density": 0.10591579861111111,
+    "chaos": 5.3293890953063965,
+    "n_persons": 20
+  },
+  {
+    "frame": 245,
+    "state": "SAFE",
+    "density": 0.10756076388888888,
+    "chaos": 2.983609676361084,
+    "n_persons": 21
+  },
+  {
+    "frame": 246,
+    "state": "SAFE",
+    "density": 0.11020399305555556,
+    "chaos": 3.27919602394104,
+    "n_persons": 24
+  },
+  {
+    "frame": 247,
+    "state": "SAFE",
+    "density": 0.11823784722222222,
+    "chaos": 2.032670259475708,
+    "n_persons": 23
+  },
+  {
+    "frame": 248,
+    "state": "SAFE",
+    "density": 0.12166666666666667,
+    "chaos": 2.1581075191497803,
+    "n_persons": 25
+  },
+  {
+    "frame": 249,
+    "state": "SAFE",
+    "density": 0.1162109375,
+    "chaos": 4.352088928222656,
+    "n_persons": 25
+  },
+  {
+    "frame": 250,
+    "state": "SAFE",
+    "density": 0.11880642361111111,
+    "chaos": 2.6282172203063965,
+    "n_persons": 25
+  },
+  {
+    "frame": 251,
+    "state": "SAFE",
+    "density": 0.12094618055555556,
+    "chaos": 3.0927014350891113,
+    "n_persons": 24
+  },
+  {
+    "frame": 252,
+    "state": "DENSE",
+    "density": 0.12318576388888888,
+    "chaos": 3.49261736869812,
+    "n_persons": 26
+  },
+  {
+    "frame": 253,
+    "state": "SAFE",
+    "density": 0.11813368055555555,
+    "chaos": 3.9501776695251465,
+    "n_persons": 24
+  },
+  {
+    "frame": 254,
+    "state": "DENSE",
+    "density": 0.1342751736111111,
+    "chaos": 5.440611362457275,
+    "n_persons": 27
+  },
+  {
+    "frame": 255,
+    "state": "DENSE",
+    "density": 0.1371875,
+    "chaos": 5.96848726272583,
+    "n_persons": 28
+  },
+  {
+    "frame": 256,
+    "state": "DENSE",
+    "density": 0.1364496527777778,
+    "chaos": 4.156606197357178,
+    "n_persons": 27
+  },
+  {
+    "frame": 257,
+    "state": "DENSE",
+    "density": 0.1390017361111111,
+    "chaos": 3.6105353832244873,
+    "n_persons": 29
+  },
+  {
+    "frame": 258,
+    "state": "DENSE",
+    "density": 0.1379079861111111,
+    "chaos": 4.096640110015869,
+    "n_persons": 28
+  },
+  {
+    "frame": 259,
+    "state": "DENSE",
+    "density": 0.13834635416666666,
+    "chaos": 7.031264781951904,
+    "n_persons": 30
+  },
+  {
+    "frame": 260,
+    "state": "DENSE",
+    "density": 0.1402734375,
+    "chaos": 3.304342746734619,
+    "n_persons": 29
+  },
+  {
+    "frame": 261,
+    "state": "DENSE",
+    "density": 0.13496961805555555,
+    "chaos": 4.292335033416748,
+    "n_persons": 28
+  },
+  {
+    "frame": 262,
+    "state": "DENSE",
+    "density": 0.13205729166666666,
+    "chaos": 5.148551940917969,
+    "n_persons": 26
+  },
+  {
+    "frame": 263,
+    "state": "DENSE",
+    "density": 0.13106336805555555,
+    "chaos": 4.577605247497559,
+    "n_persons": 26
+  },
+  {
+    "frame": 264,
+    "state": "DENSE",
+    "density": 0.1299826388888889,
+    "chaos": 6.608345985412598,
+    "n_persons": 27
+  },
+  {
+    "frame": 265,
+    "state": "DENSE",
+    "density": 0.13053819444444445,
+    "chaos": 3.545705795288086,
+    "n_persons": 30
+  },
+  {
+    "frame": 266,
+    "state": "DENSE",
+    "density": 0.12018663194444444,
+    "chaos": 3.089963436126709,
+    "n_persons": 31
+  },
+  {
+    "frame": 267,
+    "state": "DENSE",
+    "density": 0.10659722222222222,
+    "chaos": 2.883552074432373,
+    "n_persons": 30
+  },
+  {
+    "frame": 268,
+    "state": "DENSE",
+    "density": 0.12296006944444444,
+    "chaos": 2.4905407428741455,
+    "n_persons": 27
+  },
+  {
+    "frame": 269,
+    "state": "DENSE",
+    "density": 0.1228125,
+    "chaos": 4.323737144470215,
+    "n_persons": 28
+  },
+  {
+    "frame": 270,
+    "state": "DENSE",
+    "density": 0.11912760416666666,
+    "chaos": 3.1336793899536133,
+    "n_persons": 29
+  },
+  {
+    "frame": 271,
+    "state": "SAFE",
+    "density": 0.11885850694444444,
+    "chaos": 2.9164533615112305,
+    "n_persons": 29
+  },
+  {
+    "frame": 272,
+    "state": "DENSE",
+    "density": 0.12060763888888888,
+    "chaos": 3.8230667114257812,
+    "n_persons": 29
+  },
+  {
+    "frame": 273,
+    "state": "DENSE",
+    "density": 0.12030815972222222,
+    "chaos": 4.175414085388184,
+    "n_persons": 27
+  },
+  {
+    "frame": 274,
+    "state": "DENSE",
+    "density": 0.12868489583333334,
+    "chaos": 5.468331813812256,
+    "n_persons": 29
+  },
+  {
+    "frame": 275,
+    "state": "DENSE",
+    "density": 0.1304861111111111,
+    "chaos": 4.641665935516357,
+    "n_persons": 30
+  },
+  {
+    "frame": 276,
+    "state": "DENSE",
+    "density": 0.13007378472222222,
+    "chaos": 4.768728256225586,
+    "n_persons": 31
+  },
+  {
+    "frame": 277,
+    "state": "DENSE",
+    "density": 0.13282552083333332,
+    "chaos": 4.458666801452637,
+    "n_persons": 28
+  },
+  {
+    "frame": 278,
+    "state": "DENSE",
+    "density": 0.12764756944444444,
+    "chaos": 4.376095771789551,
+    "n_persons": 28
+  },
+  {
+    "frame": 279,
+    "state": "DENSE",
+    "density": 0.13043402777777777,
+    "chaos": 6.106091499328613,
+    "n_persons": 31
+  },
+  {
+    "frame": 280,
+    "state": "DENSE",
+    "density": 0.1301953125,
+    "chaos": 3.9755001068115234,
+    "n_persons": 33
+  },
+  {
+    "frame": 281,
+    "state": "DENSE",
+    "density": 0.1346527777777778,
+    "chaos": 3.941559076309204,
+    "n_persons": 31
+  },
+  {
+    "frame": 282,
+    "state": "DENSE",
+    "density": 0.133984375,
+    "chaos": 3.286252737045288,
+    "n_persons": 30
+  },
+  {
+    "frame": 283,
+    "state": "DENSE",
+    "density": 0.130859375,
+    "chaos": 3.165027379989624,
+    "n_persons": 30
+  },
+  {
+    "frame": 284,
+    "state": "DENSE",
+    "density": 0.1176953125,
+    "chaos": 5.7174248695373535,
+    "n_persons": 30
+  },
+  {
+    "frame": 285,
+    "state": "DENSE",
+    "density": 0.13057725694444444,
+    "chaos": 5.336308002471924,
+    "n_persons": 28
+  },
+  {
+    "frame": 286,
+    "state": "DENSE",
+    "density": 0.13077690972222222,
+    "chaos": 6.010940074920654,
+    "n_persons": 28
+  },
+  {
+    "frame": 287,
+    "state": "DENSE",
+    "density": 0.12099392361111111,
+    "chaos": 6.583452224731445,
+    "n_persons": 26
+  },
+  {
+    "frame": 288,
+    "state": "DENSE",
+    "density": 0.11700086805555555,
+    "chaos": 5.723104000091553,
+    "n_persons": 26
+  },
+  {
+    "frame": 289,
+    "state": "DENSE",
+    "density": 0.119296875,
+    "chaos": 6.212128162384033,
+    "n_persons": 25
+  },
+  {
+    "frame": 290,
+    "state": "DENSE",
+    "density": 0.12407118055555555,
+    "chaos": 4.190442085266113,
+    "n_persons": 26
+  },
+  {
+    "frame": 291,
+    "state": "DENSE",
+    "density": 0.12891927083333332,
+    "chaos": 5.28024435043335,
+    "n_persons": 29
+  },
+  {
+    "frame": 292,
+    "state": "DENSE",
+    "density": 0.12672743055555555,
+    "chaos": 4.10757303237915,
+    "n_persons": 27
+  },
+  {
+    "frame": 293,
+    "state": "DENSE",
+    "density": 0.1305251736111111,
+    "chaos": 3.5903637409210205,
+    "n_persons": 30
+  },
+  {
+    "frame": 294,
+    "state": "DENSE",
+    "density": 0.11861545138888889,
+    "chaos": 7.281543254852295,
+    "n_persons": 33
+  },
+  {
+    "frame": 295,
+    "state": "DENSE",
+    "density": 0.1048046875,
+    "chaos": 3.534681797027588,
+    "n_persons": 29
+  },
+  {
+    "frame": 296,
+    "state": "DENSE",
+    "density": 0.10748263888888888,
+    "chaos": 4.876075267791748,
+    "n_persons": 31
+  },
+  {
+    "frame": 297,
+    "state": "SAFE",
+    "density": 0.0946701388888889,
+    "chaos": 4.007837772369385,
+    "n_persons": 31
+  },
+  {
+    "frame": 298,
+    "state": "SAFE",
+    "density": 0.11638888888888889,
+    "chaos": 3.8829524517059326,
+    "n_persons": 29
+  },
+  {
+    "frame": 299,
+    "state": "SAFE",
+    "density": 0.11286892361111112,
+    "chaos": 6.769958019256592,
+    "n_persons": 30
+  },
+  {
+    "frame": 300,
+    "state": "SAFE",
+    "density": 0.11590277777777777,
+    "chaos": 3.2375142574310303,
+    "n_persons": 25
+  },
+  {
+    "frame": 301,
+    "state": "SAFE",
+    "density": 0.11134114583333334,
+    "chaos": 3.2657361030578613,
+    "n_persons": 27
+  },
+  {
+    "frame": 302,
+    "state": "SAFE",
+    "density": 0.1090234375,
+    "chaos": 2.98673152923584,
+    "n_persons": 28
+  },
+  {
+    "frame": 303,
+    "state": "SAFE",
+    "density": 0.10948784722222223,
+    "chaos": 3.07159423828125,
+    "n_persons": 28
+  },
+  {
+    "frame": 304,
+    "state": "SAFE",
+    "density": 0.11374131944444445,
+    "chaos": 5.4177446365356445,
+    "n_persons": 28
+  },
+  {
+    "frame": 305,
+    "state": "SAFE",
+    "density": 0.11315538194444444,
+    "chaos": 4.21388053894043,
+    "n_persons": 28
+  },
+  {
+    "frame": 306,
+    "state": "SAFE",
+    "density": 0.11572048611111112,
+    "chaos": 3.6960129737854004,
+    "n_persons": 28
+  },
+  {
+    "frame": 307,
+    "state": "SAFE",
+    "density": 0.10676215277777777,
+    "chaos": 2.9985859394073486,
+    "n_persons": 29
+  },
+  {
+    "frame": 308,
+    "state": "SAFE",
+    "density": 0.1154296875,
+    "chaos": 4.478763580322266,
+    "n_persons": 28
+  },
+  {
+    "frame": 309,
+    "state": "SAFE",
+    "density": 0.11425347222222222,
+    "chaos": 6.344139575958252,
+    "n_persons": 27
+  },
+  {
+    "frame": 310,
+    "state": "SAFE",
+    "density": 0.10120659722222222,
+    "chaos": 3.3874263763427734,
+    "n_persons": 30
+  },
+  {
+    "frame": 311,
+    "state": "SAFE",
+    "density": 0.11198784722222223,
+    "chaos": 3.3655591011047363,
+    "n_persons": 28
+  },
+  {
+    "frame": 312,
+    "state": "SAFE",
+    "density": 0.10845052083333333,
+    "chaos": 2.740168333053589,
+    "n_persons": 28
+  },
+  {
+    "frame": 313,
+    "state": "SAFE",
+    "density": 0.10487847222222223,
+    "chaos": 2.287989616394043,
+    "n_persons": 25
+  },
+  {
+    "frame": 314,
+    "state": "SAFE",
+    "density": 0.10718315972222223,
+    "chaos": 4.740426540374756,
+    "n_persons": 29
+  },
+  {
+    "frame": 315,
+    "state": "SAFE",
+    "density": 0.111640625,
+    "chaos": 3.5092613697052,
+    "n_persons": 31
+  },
+  {
+    "frame": 316,
+    "state": "SAFE",
+    "density": 0.11171006944444445,
+    "chaos": 6.493863105773926,
+    "n_persons": 29
+  },
+  {
+    "frame": 317,
+    "state": "SAFE",
+    "density": 0.1004513888888889,
+    "chaos": 5.3809075355529785,
+    "n_persons": 28
+  },
+  {
+    "frame": 318,
+    "state": "DENSE",
+    "density": 0.12378038194444445,
+    "chaos": 4.18384313583374,
+    "n_persons": 29
+  },
+  {
+    "frame": 319,
+    "state": "DENSE",
+    "density": 0.11555555555555555,
+    "chaos": 4.091206073760986,
+    "n_persons": 31
+  },
+  {
+    "frame": 320,
+    "state": "DENSE",
+    "density": 0.10687934027777778,
+    "chaos": 3.9363813400268555,
+    "n_persons": 30
+  },
+  {
+    "frame": 321,
+    "state": "SAFE",
+    "density": 0.10739149305555555,
+    "chaos": 2.4693422317504883,
+    "n_persons": 33
+  },
+  {
+    "frame": 322,
+    "state": "SAFE",
+    "density": 0.10037326388888888,
+    "chaos": 2.376117467880249,
+    "n_persons": 32
+  },
+  {
+    "frame": 323,
+    "state": "SAFE",
+    "density": 0.10588541666666666,
+    "chaos": 2.2713565826416016,
+    "n_persons": 30
+  },
+  {
+    "frame": 324,
+    "state": "SAFE",
+    "density": 0.1270703125,
+    "chaos": 4.36845064163208,
+    "n_persons": 30
+  },
+  {
+    "frame": 325,
+    "state": "SAFE",
+    "density": 0.11756510416666667,
+    "chaos": 1.6828809976577759,
+    "n_persons": 30
+  },
+  {
+    "frame": 326,
+    "state": "SAFE",
+    "density": 0.12165364583333334,
+    "chaos": 2.0860116481781006,
+    "n_persons": 30
+  },
+  {
+    "frame": 327,
+    "state": "SAFE",
+    "density": 0.11233506944444445,
+    "chaos": 1.955392837524414,
+    "n_persons": 32
+  },
+  {
+    "frame": 328,
+    "state": "DENSE",
+    "density": 0.1228515625,
+    "chaos": 2.1548967361450195,
+    "n_persons": 32
+  },
+  {
+    "frame": 329,
+    "state": "SAFE",
+    "density": 0.11342013888888888,
+    "chaos": 3.7941629886627197,
+    "n_persons": 31
+  },
+  {
+    "frame": 330,
+    "state": "SAFE",
+    "density": 0.10965277777777778,
+    "chaos": 2.2258753776550293,
+    "n_persons": 29
+  },
+  {
+    "frame": 331,
+    "state": "SAFE",
+    "density": 0.12038628472222222,
+    "chaos": 2.590975284576416,
+    "n_persons": 31
+  },
+  {
+    "frame": 332,
+    "state": "DENSE",
+    "density": 0.12619791666666666,
+    "chaos": 2.2839367389678955,
+    "n_persons": 27
+  },
+  {
+    "frame": 333,
+    "state": "DENSE",
+    "density": 0.12652777777777777,
+    "chaos": 1.7492796182632446,
+    "n_persons": 30
+  },
+  {
+    "frame": 334,
+    "state": "DENSE",
+    "density": 0.13139322916666665,
+    "chaos": 4.1648850440979,
+    "n_persons": 33
+  },
+  {
+    "frame": 335,
+    "state": "DENSE",
+    "density": 0.13141927083333332,
+    "chaos": 1.7644433975219727,
+    "n_persons": 32
+  },
+  {
+    "frame": 336,
+    "state": "DENSE",
+    "density": 0.12237413194444445,
+    "chaos": 1.7363982200622559,
+    "n_persons": 35
+  },
+  {
+    "frame": 337,
+    "state": "DENSE",
+    "density": 0.12333767361111111,
+    "chaos": 2.167015790939331,
+    "n_persons": 34
+  },
+  {
+    "frame": 338,
+    "state": "DENSE",
+    "density": 0.12092881944444445,
+    "chaos": 2.241177797317505,
+    "n_persons": 34
+  },
+  {
+    "frame": 339,
+    "state": "DENSE",
+    "density": 0.1303125,
+    "chaos": 3.885413646697998,
+    "n_persons": 31
+  },
+  {
+    "frame": 340,
+    "state": "DENSE",
+    "density": 0.12696614583333332,
+    "chaos": 1.8628168106079102,
+    "n_persons": 32
+  },
+  {
+    "frame": 341,
+    "state": "DENSE",
+    "density": 0.12318576388888888,
+    "chaos": 1.8471970558166504,
+    "n_persons": 31
+  }
+]
